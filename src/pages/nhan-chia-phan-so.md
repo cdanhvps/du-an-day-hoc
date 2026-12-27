@@ -1,3 +1,7 @@
+---
+layout: ../layouts/Layout.astro
+title: Nhân, chia phân số
+---
 # BÀI HỌC: NHÂN, CHIA PHÂN SỐ
 
 **Môn:** Toán 6  

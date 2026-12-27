@@ -24,21 +24,29 @@ Sau bài học, học sinh có thể:
 
 Công thức:
 
-\[\frac{a}{m}+\frac{b}{m}=\frac{a+b}{m}\quad (m\ne 0)\]
+$$
+\frac{a}{m}+\frac{b}{m}=\frac{a+b}{m}\quad (m\ne 0)
+$$
 
 **Ví dụ 1.** Tính:
 
-\[\frac{2}{7}+\frac{3}{7}\]
+$$
+\frac{2}{7}+\frac{3}{7}
+$$
 
 **Giải:**
 
 Vì hai phân số có cùng mẫu số nên ta cộng hai tử số và giữ nguyên mẫu số:
 
-\[\begin{aligned}\frac{2}{7}+\frac{3}{7}&=\frac{2+3}{7}\\&=\frac{5}{7}\end{aligned}\]
+$$
+\begin{aligned}\frac{2}{7}+\frac{3}{7}&=\frac{2+3}{7}\\&=\frac{5}{7}\end{aligned}
+$$
 
 Vậy:
 
-\[\boxed{\frac{2}{7}+\frac{3}{7}=\frac{5}{7}}\]
+$$
+\boxed{\frac{2}{7}+\frac{3}{7}=\frac{5}{7}}
+$$
 
 ### 2. Cộng hai phân số khác mẫu
 
@@ -53,25 +61,35 @@ Vậy:
 
 **Ví dụ 2.** Tính:
 
-\[\frac{1}{3}+\frac{2}{5}\]
+$$
+\frac{1}{3}+\frac{2}{5}
+$$
 
 **Giải:**
 
 Bước 1. Tìm mẫu số chung:
 
-\[BCNN(3,5)=15\]
+$$
+BCNN(3,5)=15
+$$
 
 Bước 2. Quy đồng mẫu số:
 
-\[\frac{1}{3}=\frac{5}{15};\qquad\frac{2}{5}=\frac{6}{15}\]
+$$
+\frac{1}{3}=\frac{5}{15};\qquad\frac{2}{5}=\frac{6}{15}
+$$
 
 Bước 3. Thực hiện phép cộng:
 
-\[\begin{aligned}\frac{1}{3}+\frac{2}{5}&=\frac{5}{15}+\frac{6}{15}\\&=\frac{5+6}{15}\\&=\frac{11}{15}\end{aligned}\]
+$$
+\begin{aligned}\frac{1}{3}+\frac{2}{5}&=\frac{5}{15}+\frac{6}{15}\\&=\frac{5+6}{15}\\&=\frac{11}{15}\end{aligned}
+$$
 
 Vậy:
 
-\[\boxed{\frac{1}{3}+\frac{2}{5}=\frac{11}{15}}\]
+$$
+\boxed{\frac{1}{3}+\frac{2}{5}=\frac{11}{15}}
+$$
 
 ### 3. Trừ hai phân số cùng mẫu
 
@@ -79,19 +97,27 @@ Vậy:
 
 Công thức:
 
-\[\frac{a}{m}-\frac{b}{m}=\frac{a-b}{m}\quad (m\ne 0)\]
+$$
+\frac{a}{m}-\frac{b}{m}=\frac{a-b}{m}\quad (m\ne 0)
+$$
 
 **Ví dụ 3.** Tính:
 
-\[\frac{5}{8}-\frac{2}{8}\]
+$$
+\frac{5}{8}-\frac{2}{8}
+$$
 
 **Giải:**
 
-\[\begin{aligned}\frac{5}{8}-\frac{2}{8}&=\frac{5-2}{8}\\&=\frac{3}{8}\end{aligned}\]
+$$
+\begin{aligned}\frac{5}{8}-\frac{2}{8}&=\frac{5-2}{8}\\&=\frac{3}{8}\end{aligned}
+$$
 
 Vậy:
 
-\[\boxed{\frac{5}{8}-\frac{2}{8}=\frac{3}{8}}\]
+$$
+\boxed{\frac{5}{8}-\frac{2}{8}=\frac{3}{8}}
+$$
 
 ### 4. Trừ hai phân số khác mẫu
 
@@ -99,25 +125,35 @@ Vậy:
 
 **Ví dụ 4.** Tính:
 
-\[\frac{3}{4}-\frac{1}{6}\]
+$$
+\frac{3}{4}-\frac{1}{6}
+$$
 
 **Giải:**
 
 Bước 1. Tìm mẫu số chung:
 
-\[BCNN(4,6)=12\]
+$$
+BCNN(4,6)=12
+$$
 
 Bước 2. Quy đồng mẫu số:
 
-\[\frac{3}{4}=\frac{9}{12};\qquad\frac{1}{6}=\frac{2}{12}\]
+$$
+\frac{3}{4}=\frac{9}{12};\qquad\frac{1}{6}=\frac{2}{12}
+$$
 
 Bước 3. Thực hiện phép trừ:
 
-\[\begin{aligned}\frac{3}{4}-\frac{1}{6}&=\frac{9}{12}-\frac{2}{12}\\&=\frac{9-2}{12}\\&=\frac{7}{12}\end{aligned}\]
+$$
+\begin{aligned}\frac{3}{4}-\frac{1}{6}&=\frac{9}{12}-\frac{2}{12}\\&=\frac{9-2}{12}\\&=\frac{7}{12}\end{aligned}
+$$
 
 Vậy:
 
-\[\boxed{\frac{3}{4}-\frac{1}{6}=\frac{7}{12}}\]
+$$
+\boxed{\frac{3}{4}-\frac{1}{6}=\frac{7}{12}}
+$$
 
 ## III. TÍNH CHẤT CỦA PHÉP CỘNG PHÂN SỐ
 
@@ -125,23 +161,31 @@ Vậy:
 
 Khi đổi chỗ các phân số trong một tổng thì tổng không thay đổi.
 
-\[\frac{a}{b}+\frac{c}{d}=\frac{c}{d}+\frac{a}{b}\]
+$$
+\frac{a}{b}+\frac{c}{d}=\frac{c}{d}+\frac{a}{b}
+$$
 
 Ví dụ:
 
-\[\frac{1}{3}+\frac{2}{5}=\frac{2}{5}+\frac{1}{3}\]
+$$
+\frac{1}{3}+\frac{2}{5}=\frac{2}{5}+\frac{1}{3}
+$$
 
 ### 2. Tính chất kết hợp
 
 Khi cộng ba phân số, ta có thể thay đổi cách nhóm các số hạng mà tổng không thay đổi.
 
-\[\left(\frac{a}{b}+\frac{c}{d}\right)+\frac{e}{f}=\frac{a}{b}+\left(\frac{c}{d}+\frac{e}{f}\right)\]
+$$
+\left(\frac{a}{b}+\frac{c}{d}\right)+\frac{e}{f}=\frac{a}{b}+\left(\frac{c}{d}+\frac{e}{f}\right)
+$$
 
 ### 3. Cộng với số 0
 
 Cộng một phân số với số 0 thì kết quả bằng chính phân số đó.
 
-\[\frac{a}{b}+0=0+\frac{a}{b}=\frac{a}{b}\]
+$$
+\frac{a}{b}+0=0+\frac{a}{b}=\frac{a}{b}
+$$
 
 ### 4. Lưu ý về phép trừ
 
@@ -149,7 +193,9 @@ Phép trừ phân số không có tính chất giao hoán và kết hợp.
 
 Ví dụ:
 
-\[\frac{3}{4}-\frac{1}{4}\ne\frac{1}{4}-\frac{3}{4}\]
+$$
+\frac{3}{4}-\frac{1}{4}\ne\frac{1}{4}-\frac{3}{4}
+$$
 
 ## IV. CÁC DẠNG TOÁN THƯỜNG GẶP
 
@@ -157,87 +203,107 @@ Ví dụ:
 
 **Ví dụ 1.** Tính:
 
-\[A=\frac{2}{9}+\frac{4}{9}\]
+$$
+A=\frac{2}{9}+\frac{4}{9}
+$$
 
 **Giải:**
 
-\[A=\frac{2+4}{9}=\frac{6}{9}=\frac{2}{3}\]
+$$
+A=\frac{2+4}{9}=\frac{6}{9}=\frac{2}{3}
+$$
 
 **Ví dụ 2.** Tính:
 
-\[B=\frac{5}{6}-\frac{1}{4}\]
+$$
+B=\frac{5}{6}-\frac{1}{4}
+$$
 
 **Giải:**
 
-\[\begin{aligned}B&=\frac{10}{12}-\frac{3}{12}\\&=\frac{7}{12}\end{aligned}\]
+$$
+\begin{aligned}B&=\frac{10}{12}-\frac{3}{12}\\&=\frac{7}{12}\end{aligned}
+$$
 
 ### Dạng 2. Tính hợp lí
 
 **Ví dụ.** Tính:
 
-\[A=\frac{1}{5}+\frac{3}{7}+\frac{4}{5}\]
+$$
+A=\frac{1}{5}+\frac{3}{7}+\frac{4}{5}
+$$
 
 **Giải:**
 
 Áp dụng tính chất giao hoán và kết hợp:
 
-\[\begin{aligned}A&=\left(\frac{1}{5}+\frac{4}{5}\right)+\frac{3}{7}\\&=1+\frac{3}{7}\\&=\frac{10}{7}\end{aligned}\]
+$$
+\begin{aligned}A&=\left(\frac{1}{5}+\frac{4}{5}\right)+\frac{3}{7}\\&=1+\frac{3}{7}\\&=\frac{10}{7}\end{aligned}
+$$
 
 ### Dạng 3. Tìm số chưa biết
 
-**Ví dụ.** Tìm \(x\), biết:
+**Ví dụ.** Tìm $x$, biết:
 
-\[x+\frac{2}{5}=\frac{4}{5}\]
+$$
+x+\frac{2}{5}=\frac{4}{5}
+$$
 
 **Giải:**
 
-\[\begin{aligned}x&=\frac{4}{5}-\frac{2}{5}\\x&=\frac{2}{5}\end{aligned}\]
+$$
+\begin{aligned}x&=\frac{4}{5}-\frac{2}{5}\\x&=\frac{2}{5}\end{aligned}
+$$
 
 Vậy:
 
-\[\boxed{x=\frac{2}{5}}\]
+$$
+\boxed{x=\frac{2}{5}}
+$$
 
 ### Dạng 4. Bài toán thực tế
 
-**Ví dụ.** Một bể nước đang chứa lượng nước bằng \(\frac{2}{5}\) dung tích bể. Người ta đổ thêm lượng nước bằng \(\frac{1}{4}\) dung tích bể. Hỏi bể chứa bao nhiêu phần dung tích sau khi đổ thêm?
+**Ví dụ.** Một bể nước đang chứa lượng nước bằng $\frac{2}{5}$ dung tích bể. Người ta đổ thêm lượng nước bằng $\frac{1}{4}$ dung tích bể. Hỏi bể chứa bao nhiêu phần dung tích sau khi đổ thêm?
 
 **Giải:**
 
 Lượng nước trong bể sau khi đổ thêm là:
 
-\[\begin{aligned}\frac{2}{5}+\frac{1}{4}&=\frac{8}{20}+\frac{5}{20}\\&=\frac{13}{20}\end{aligned}\]
+$$
+\begin{aligned}\frac{2}{5}+\frac{1}{4}&=\frac{8}{20}+\frac{5}{20}\\&=\frac{13}{20}\end{aligned}
+$$
 
-Vậy bể chứa \(\frac{13}{20}\) dung tích.
+Vậy bể chứa $\frac{13}{20}$ dung tích.
 
 ## V. BÀI TẬP LUYỆN TẬP
 
 ### Bài 1. Tính các phép tính sau
 
-a) \(\displaystyle \frac{3}{7}+\frac{2}{7}\)
+a) $\displaystyle \frac{3}{7}+\frac{2}{7}$
 
-b) \(\displaystyle \frac{5}{9}-\frac{2}{9}\)
+b) $\displaystyle \frac{5}{9}-\frac{2}{9}$
 
-c) \(\displaystyle \frac{1}{2}+\frac{1}{3}\)
+c) $\displaystyle \frac{1}{2}+\frac{1}{3}$
 
-d) \(\displaystyle \frac{5}{6}-\frac{1}{3}\)
+d) $\displaystyle \frac{5}{6}-\frac{1}{3}$
 
 ### Bài 2. Thực hiện phép tính
 
-a) \(\displaystyle A=\frac{2}{3}+\frac{1}{4}\)
+a) $\displaystyle A=\frac{2}{3}+\frac{1}{4}$
 
-b) \(\displaystyle B=\frac{7}{8}-\frac{1}{6}\)
+b) $\displaystyle B=\frac{7}{8}-\frac{1}{6}$
 
-c) \(\displaystyle C=\frac{3}{5}+\frac{1}{2}-\frac{1}{10}\)
+c) $\displaystyle C=\frac{3}{5}+\frac{1}{2}-\frac{1}{10}$
 
 ### Bài 3. Tính hợp lí
 
-a) \(\displaystyle A=\frac{2}{7}+\frac{3}{5}+\frac{5}{7}\)
+a) $\displaystyle A=\frac{2}{7}+\frac{3}{5}+\frac{5}{7}$
 
-b) \(\displaystyle B=\frac{4}{9}+\frac{2}{3}+\frac{5}{9}\)
+b) $\displaystyle B=\frac{4}{9}+\frac{2}{3}+\frac{5}{9}$
 
 ### Bài 4. Bài toán thực tế
 
-Một học sinh đọc sách trong hai ngày. Ngày thứ nhất đọc được \(\frac{2}{7}\) quyển sách, ngày thứ hai đọc được \(\frac{3}{7}\) quyển sách.
+Một học sinh đọc sách trong hai ngày. Ngày thứ nhất đọc được $\frac{2}{7}$ quyển sách, ngày thứ hai đọc được $\frac{3}{7}$ quyển sách.
 
 a) Sau hai ngày, học sinh đọc được bao nhiêu phần quyển sách?
 
@@ -265,35 +331,35 @@ b) Học sinh còn phải đọc bao nhiêu phần quyển sách?
 
 ## VII. CÂU HỎI KIỂM TRA NHANH
 
-**Câu 1.** Kết quả của phép tính \(\frac{2}{5}+\frac{1}{5}\) là:
+**Câu 1.** Kết quả của phép tính $\frac{2}{5}+\frac{1}{5}$ là:
 
-A. \(\frac{3}{10}\)
+A. $\frac{3}{10}$
 
-B. \(\frac{3}{5}\)
+B. $\frac{3}{5}$
 
-C. \(\frac{2}{5}\)
+C. $\frac{2}{5}$
 
-D. \(\frac{1}{5}\)
+D. $\frac{1}{5}$
 
-**Câu 2.** Kết quả của \(\frac{1}{2}+\frac{1}{3}\) là:
+**Câu 2.** Kết quả của $\frac{1}{2}+\frac{1}{3}$ là:
 
-A. \(\frac{2}{5}\)
+A. $\frac{2}{5}$
 
-B. \(\frac{2}{6}\)
+B. $\frac{2}{6}$
 
-C. \(\frac{5}{6}\)
+C. $\frac{5}{6}$
 
-D. \(\frac{1}{6}\)
+D. $\frac{1}{6}$
 
-**Câu 3.** Kết quả của \(\frac{3}{4}-\frac{1}{4}\), sau khi rút gọn, là:
+**Câu 3.** Kết quả của $\frac{3}{4}-\frac{1}{4}$, sau khi rút gọn, là:
 
-A. \(\frac{2}{8}\)
+A. $\frac{2}{8}$
 
-B. \(\frac{1}{2}\)
+B. $\frac{1}{2}$
 
-C. \(\frac{4}{4}\)
+C. $\frac{4}{4}$
 
-D. \(\frac{1}{4}\)
+D. $\frac{1}{4}$
 
 **Câu 4.** Muốn cộng hai phân số khác mẫu, ta phải:
 
@@ -331,4 +397,4 @@ Giáo viên có thể tổ chức bài học theo trình tự:
 4. **Vận dụng:** Tổ chức giải quyết bài toán thực tế có sử dụng phép cộng, trừ phân số.
 5. **Đánh giá:** Sử dụng câu hỏi kiểm tra nhanh để đánh giá mức độ nắm kiến thức của học sinh.
 
-**Lưu ý khi sử dụng:** Tệp Markdown sử dụng cú pháp công thức LaTeX với dấu `$...$` cho công thức trong dòng và `$$...$$` hoặc `\[...\]` cho công thức độc lập. Khi hiển thị trên website hoặc trình soạn thảo, cần bật hỗ trợ MathJax hoặc KaTeX tương ứng.
+**Lưu ý khi sử dụng:** Tệp Markdown sử dụng cú pháp công thức LaTeX với dấu `$...$` cho công thức trong dòng và `$$...$$` hoặc `$$...$$` cho công thức độc lập. Khi hiển thị trên website hoặc trình soạn thảo, cần bật hỗ trợ MathJax hoặc KaTeX tương ứng.

@@ -1,0 +1,16 @@
+---
+import '../styles/global.css';
+import 'katex/dist/katex.min.css';
+const title = Astro.props.frontmatter?.title ?? Astro.props.title ?? 'Dạy học';
+---
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <slot />
+  </body>
+</html>

@@ -11,8 +11,7 @@ import rehypeKatex from 'rehype-katex';
 export default defineConfig({
   site: 'https://cdanhvps.github.io',
   base: process.env.GITHUB_ACTIONS ? '/du-an-day-hoc' : '/',
-  site: 'https://cdanhvps.github.io',
-  base: process.env.GITHUB_ACTIONS ? '/du-an-day-hoc' : '/',
+  
   vite: {
     plugins: [tailwindcss()]
   },

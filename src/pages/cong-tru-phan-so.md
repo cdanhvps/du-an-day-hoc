@@ -1,3 +1,7 @@
+---
+layout: ../layouts/Layout.astro
+title: Cộng, trừ phân số
+---
 # NỘI DUNG BÀI GIẢNG TOÁN 6
 
 ## BÀI: CỘNG, TRỪ PHÂN SỐ
